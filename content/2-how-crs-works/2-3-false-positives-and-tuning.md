@@ -45,7 +45,7 @@ This example log entry provides lots of information about the rule match. Some o
   `[data "Matched Data: <h1> found within ARGS:wp_post: <h1>welcome to my blog</h1>"]`
 
 {{% notice style="tip" icon="puzzle-piece" %}}
-CRS ships with a prebuilt *rule exclusion package* for WordPress, as well as other popular web applications, to help prevent false positives. See the section on [rule exclusion packages]({{% ref "#rule-exclusion-packages" %}}) for details. 
+Prebuilt *rule exclusion packages* are available as plugins for WordPress, as well as other popular web applications, to help prevent false positives. See the section on [rule exclusion packages]({{% ref "#rule-exclusion-packages" %}}) for details. 
 {{% /notice %}}
 
 ### Why are False Positives a Problem?
@@ -398,18 +398,9 @@ If running CRS where it has been integrated into a commercial product or CDN the
 If running multiple web applications, it is highly recommended to enable a rule exclusion package only for the application it belongs to. Plugins can be limited to a single location, `WebAppID`, or hostname, as described under [conditionally enable plugins for multi-application environments]({{% ref "4-about-plugins/4-1-plugins#conditionally-enable-plugins-for-multi-application-environments" %}}).
 {{% /notice %}}
 
-Rule exclusion packages are currently available for the following web applications:
+Rule exclusion packages for many popular web applications, maintained both by the CRS project and by third parties, are listed in the [CRS plugin registry](https://github.com/coreruleset/plugin-registry).
 
-- [cPanel](https://github.com/coreruleset/cpanel-rule-exclusions-plugin)
-- [DokuWiki](https://github.com/coreruleset/dokuwiki-rule-exclusions-plugin)
-- [Drupal](https://github.com/coreruleset/drupal-rule-exclusions-plugin)
-- [Nextcloud](https://github.com/coreruleset/nextcloud-rule-exclusions-plugin)
-- [phpBB](https://github.com/coreruleset/phpbb-rule-exclusions-plugin)
-- [phpMyAdmin](https://github.com/coreruleset/phpmyadmin-rule-exclusions-plugin)
-- [WordPress](https://github.com/coreruleset/wordpress-rule-exclusions-plugin)
-- [XenForo](https://github.com/coreruleset/xenforo-rule-exclusions-plugin)
-
-The CRS project is always looking to work with other communities and individuals to add support for additional web applications. Please get in touch via [GitHub](https://github.com/coreruleset/coreruleset) to discuss writing a rule exclusion package for a specific web application.
+The CRS project is always looking to work with other communities and individuals to add support for additional web applications. To contribute a rule exclusion package, see [writing plugins]({{% ref "4-about-plugins/4-2-writing-plugins" %}}) and open a pull request at the plugin registry.
 
 ## Further Reading
 
