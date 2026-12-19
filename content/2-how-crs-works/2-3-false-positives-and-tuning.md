@@ -45,7 +45,7 @@ This example log entry provides lots of information about the rule match. Some o
   `[data "Matched Data: <h1> found within ARGS:wp_post: <h1>welcome to my blog</h1>"]`
 
 {{% notice style="tip" icon="puzzle-piece" %}}
-Prebuilt *rule exclusion packages* are available as plugins for WordPress, as well as other popular web applications, to help prevent false positives. See the section on [rule exclusion packages]({{% ref "#rule-exclusion-packages" %}}) for details. 
+Prebuilt *rule exclusion packages* are available as plugins for many popular web applications, to help prevent false positives. See the section on [rule exclusion packages]({{% ref "#rule-exclusion-packages" %}}) for details.
 {{% /notice %}}
 
 ### Why are False Positives a Problem?
@@ -386,7 +386,7 @@ Multiple conditions can also be chained together to create a logical AND by usin
 
 #### Rule Exclusion Packages
 
-*Rule exclusion packages* provide application-specific rule exclusions for a selection of popular web applications, designed to prevent false positives from occurring when CRS is put in front of one of these web applications.
+**Rule exclusion packages** provide application-specific rule exclusions for a selection of popular web applications, designed to prevent false positives from occurring when CRS is put in front of one of these web applications.
 
 The packages should be viewed as a good *starting point* from which to build upon. Some false positives may still occur, for example if working at a high paranoia level, if using a very new or old version of the application, if using plug-ins, add-ons, or user customizations.
 
