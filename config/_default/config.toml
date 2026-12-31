@@ -46,7 +46,7 @@ home = ['html', 'rss', 'print']
   #custom_css = ["css/foo.css", "css/bar.css"]
 
   # CRS related parameters
-  crs_latest_release = "4.30.0"
+  crs_latest_release = "4.32.0"
   crs_dev_branch = "main"
   crs_install_dir = "/etc/crs4"
 
